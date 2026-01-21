@@ -1,36 +1,198 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart Digital Creative Website
 
-## Getting Started
+Modern Next.js website with admin dashboard for Smart Digital Creative Management & Resources.
 
-First, run the development server:
+## 🚀 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Setup environment variables
+cp .env.local.example .env.local
+nano .env.local
+
+# Initialize database
+npm run db:init
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📋 Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- ✅ Modern Next.js 16.1.4 with App Router
+- ✅ React 19.2.0
+- ✅ TypeScript with strict mode
+- ✅ MySQL database integration
+- ✅ Admin dashboard with authentication
+- ✅ Argon2id password hashing
+- ✅ Session-based authentication
+- ✅ Responsive design
+- ✅ Property-based testing with fast-check
+- ✅ Vitest testing framework
 
-## Learn More
+## 🗂️ Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+smartcreative-website/
+├── app/                    # Next.js app directory
+│   ├── dashboard/         # Admin dashboard pages
+│   ├── login/             # Login page
+│   └── ...                # Public pages
+├── lib/                   # Shared libraries
+│   ├── auth/             # Authentication services
+│   └── db/               # Database connection
+├── database/             # Database migrations
+│   └── migrations/       # SQL migration files
+├── .kiro/                # Project documentation
+│   ├── specs/           # All specifications
+│   └── steering/        # Development guidelines
+└── ...
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 Documentation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All documentation is organized in `.kiro/specs/`:
 
-## Deploy on Vercel
+### Quick Links
+- **[Getting Started](.kiro/specs/database-setup/QUICK_START.md)** - Setup guide
+- **[Deployment](.kiro/specs/deployment-guide/QUICK_DEPLOY.md)** - Deploy to production
+- **[Security](.kiro/specs/security-setup/SECURITY.md)** - Security best practices
+- **[Testing](.kiro/specs/testing-setup/TESTING_SETUP.md)** - Testing guide
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Documentation Categories
+- **[Database Setup](.kiro/specs/database-setup/)** - MySQL configuration
+- **[Deployment Guide](.kiro/specs/deployment-guide/)** - Production deployment
+- **[Security Setup](.kiro/specs/security-setup/)** - Security practices
+- **[Testing Setup](.kiro/specs/testing-setup/)** - Testing infrastructure
+- **[Admin Dashboard](.kiro/specs/admin-dashboard-system/)** - Dashboard specs
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [.kiro/specs/README.md](.kiro/specs/README.md) for complete documentation index.
+
+## 🛠️ Development
+
+```bash
+# Development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Run tests
+npm test
+
+# Run tests with UI
+npm run test:ui
+
+# Run tests with coverage
+npm run test:coverage
+
+# Initialize database
+npm run db:init
+```
+
+## 🔒 Environment Variables
+
+Required environment variables (see `.env.local.example`):
+
+```env
+DATABASE_HOST=localhost
+DATABASE_USER=root
+DATABASE_PASSWORD=your-password
+DATABASE_NAME=smartcreative
+SESSION_SECRET=your-secret-key
+NODE_ENV=development
+```
+
+See [ENV_SETUP.md](.kiro/specs/security-setup/ENV_SETUP.md) for detailed setup.
+
+## 🗄️ Database
+
+MySQL database with two main tables:
+- **users** - Admin user accounts
+- **sessions** - Authentication sessions
+
+See [Database Setup](.kiro/specs/database-setup/) for details.
+
+## 🧪 Testing
+
+Dual testing approach:
+- **Unit Tests** - Specific examples and edge cases
+- **Property Tests** - Universal properties with fast-check
+
+```bash
+npm test                 # Run all tests
+npm run test:ui         # Interactive test UI
+npm run test:coverage   # Coverage report
+```
+
+## 🚀 Deployment
+
+### cPanel Deployment
+
+1. Build production package
+2. Upload to cPanel
+3. Configure Node.js app
+4. Start application
+
+See [Quick Deploy Guide](.kiro/specs/deployment-guide/QUICK_DEPLOY.md) for details.
+
+### Vercel Deployment
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+## 📦 Tech Stack
+
+- **Framework**: Next.js 16.1.4
+- **UI Library**: React 19.2.0
+- **Language**: TypeScript 5.x
+- **Database**: MySQL 8.0+
+- **Password Hashing**: Argon2id
+- **Testing**: Vitest + fast-check
+- **Styling**: CSS Modules + Bootstrap
+
+## 🔐 Security
+
+- ✅ Argon2id password hashing with salt
+- ✅ httpOnly session cookies
+- ✅ Parameterized SQL queries (SQL injection prevention)
+- ✅ Input validation and sanitization
+- ✅ Rate limiting on login attempts
+- ✅ CSRF protection
+- ✅ XSS prevention
+
+See [SECURITY.md](.kiro/specs/security-setup/SECURITY.md) for best practices.
+
+## 📝 License
+
+Private - Smart Digital Creative Management & Resources
+
+## 🤝 Contributing
+
+This is a private project. For internal development guidelines, see [.kiro/steering/agents.md](.kiro/steering/agents.md).
+
+## 📞 Support
+
+For issues or questions:
+- Check documentation in `.kiro/specs/`
+- Review troubleshooting guides
+- Contact development team
+
+---
+
+**Version**: 0.1.0  
+**Last Updated**: January 2026  
+**Node.js**: 20.19.4+  
+**Next.js**: 16.1.4

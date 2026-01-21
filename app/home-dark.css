@@ -1,0 +1,1083 @@
+/* Dark Theme with Neon Effects & Parallax */
+
+/* Dark Background Override */
+.main {
+  background: #000000;
+  color: #ffffff;
+}
+
+.section {
+  background: #000000 !important;
+  color: #ffffff;
+}
+
+.light-background {
+  background: rgba(10, 10, 10, 0.95) !important;
+}
+
+.mission-animated,
+.alt-dark-background {
+  background: #000000 !important;
+}
+
+.dark-background {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%) !important;
+}
+
+/* Hero Section - Background image with dark overlay */
+.hero {
+  background-image: url('/assets/img/home.png') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.5) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Hollow/Outline Text Effect for Headings - Elegant Version */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h1.with-separator {
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 
+    2px 2px 0px rgba(0, 255, 255, 0.3),
+    -2px -2px 0px rgba(0, 255, 255, 0.3);
+}
+
+/* Hero Section Text with Outline for Better Visibility */
+.hero p {
+  color: #ffffff;
+  text-shadow: 
+    1px 1px 2px rgba(0, 0, 0, 0.9),
+    -1px -1px 2px rgba(0, 0, 0, 0.9),
+    1px -1px 2px rgba(0, 0, 0, 0.9),
+    -1px 1px 2px rgba(0, 0, 0, 0.9),
+    2px 2px 4px rgba(0, 0, 0, 0.8);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* Hollow text for section titles - subtle & elegant */
+.section-title h2 {
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.8);
+  text-stroke: 2px rgba(255, 255, 255, 0.8);
+  font-size: 48px;
+  font-weight: 900;
+  text-shadow: 
+    0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.section-title p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Hollow Title - Special class for Mission titles */
+.hollow-title {
+  color: transparent !important;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.9) !important;
+  text-stroke: 2px rgba(255, 255, 255, 0.9) !important;
+  font-size: 48px !important;
+  font-weight: 900 !important;
+  text-shadow: 
+    0 0 20px rgba(255, 255, 255, 0.4),
+    0 0 40px rgba(0, 255, 255, 0.2) !important;
+}
+
+/* About Us Section - Elegant, NO neon */
+.about-section .section-title h2.hollow-title {
+  /* Let hollow-title class handle the styling */
+}
+
+.about-section h3,
+.about-section h4,
+.about-section h5 {
+  color: #ffffff;
+  text-shadow: none;
+}
+
+.about-section p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Mission Section - Allow neon effects */
+.mission-section h3,
+.mission-section h4 {
+  color: #ffffff;
+}
+
+/* Parallax Sections */
+.parallax-section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Mission Section - Floating Shapes Animation */
+.floating-shapes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-shapes::before,
+.floating-shapes::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  animation: float 15s infinite ease-in-out;
+}
+
+.floating-shapes::before {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.15) 0%, transparent 70%);
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.floating-shapes::after {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.12) 0%, transparent 70%);
+  bottom: 15%;
+  right: 10%;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(30px, -30px) scale(1.1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translate(-20px, 20px) scale(0.9);
+    opacity: 0.4;
+  }
+  75% {
+    transform: translate(40px, 10px) scale(1.05);
+    opacity: 0.6;
+  }
+}
+
+/* Vision Section - UNIQUE Gradient Cards Design */
+.vision-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.vision-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+  pointer-events: none;
+  animation: visionGlow 8s infinite ease-in-out;
+}
+
+.vision-glow-1 {
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  top: -10%;
+  right: 10%;
+  animation-delay: 0s;
+}
+
+.vision-glow-2 {
+  width: 600px;
+  height: 600px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  bottom: -15%;
+  left: 5%;
+  animation-delay: 4s;
+}
+
+@keyframes visionGlow {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate(50px, -50px) scale(1.2);
+    opacity: 0.4;
+  }
+}
+
+/* Vision Gradient Cards */
+.vision-card {
+  position: relative;
+  padding: 3rem;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.vision-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+
+.gradient-card-blue {
+  background: linear-gradient(135deg, rgba(30, 87, 153, 0.8) 0%, rgba(32, 124, 229, 0.6) 100%);
+}
+
+.gradient-card-purple {
+  background: linear-gradient(135deg, rgba(106, 17, 203, 0.8) 0%, rgba(142, 45, 226, 0.6) 100%);
+}
+
+.gradient-card-teal {
+  background: linear-gradient(135deg, rgba(17, 153, 142, 0.8) 0%, rgba(56, 239, 125, 0.6) 100%);
+}
+
+.vision-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 0%, rgba(255, 255, 255, 0.05) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.vision-card:hover .vision-card-overlay {
+  opacity: 1;
+}
+
+.vision-card-icon {
+  margin-bottom: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.vision-card-icon i {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.vision-card-content h3 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.vision-card-content p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  line-height: 1.7;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.parallax-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(0, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 0, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(0, 255, 0, 0.08) 0%, transparent 50%);
+  animation: parallaxFloat 20s ease-in-out infinite;
+}
+
+@keyframes parallaxFloat {
+  0%, 100% { 
+    transform: translateY(0) scale(1); 
+    opacity: 1;
+  }
+  50% { 
+    transform: translateY(-30px) scale(1.05); 
+    opacity: 0.8;
+  }
+}
+
+/* Neon Cards */
+.neon-card {
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid #00ffff;
+  border-radius: 12px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 0 20px rgba(0, 255, 255, 0.5),
+    inset 0 0 20px rgba(0, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.neon-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 
+    0 0 40px rgba(0, 255, 255, 0.8),
+    0 0 60px rgba(0, 255, 255, 0.5),
+    inset 0 0 30px rgba(0, 255, 255, 0.2);
+  border-color: #ff00ff;
+}
+
+.neon-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.neon-card:hover::before {
+  left: 100%;
+}
+
+/* Multi-color Neon Cards */
+.neon-card-cyan {
+  border-color: #00ffff;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.neon-card-magenta {
+  border-color: #ff00ff;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.neon-card-yellow {
+  border-color: #ffff00;
+  box-shadow: 0 0 20px rgba(255, 255, 0, 0.5);
+}
+
+.neon-card-green {
+  border-color: #00ff00;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+/* Neon Stats */
+.neon-stat {
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 
+    0 0 30px rgba(0, 255, 255, 0.6),
+    inset 0 0 20px rgba(0, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-stat::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.3) 0%, transparent 70%);
+  animation: rotateStat 10s linear infinite;
+}
+
+@keyframes rotateStat {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.neon-stat-number {
+  font-size: 48px;
+  font-weight: 900;
+  color: #00ffff;
+  text-shadow: 
+    0 0 20px rgba(0, 255, 255, 1),
+    0 0 40px rgba(0, 255, 255, 0.8);
+  position: relative;
+  z-index: 1;
+}
+
+.neon-stat-label {
+  color: #ffffff;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Neon Buttons - Clean style without border box */
+.btn-get-started,
+.btn-watch-video {
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: #ffffff !important;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.btn-get-started {
+  background: rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.5);
+}
+
+.btn-get-started:hover {
+  background: rgba(0, 255, 255, 0.3);
+  border-color: rgba(0, 255, 255, 0.8);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.btn-watch-video {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.btn-watch-video:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* Neon Icons */
+.neon-icon {
+  color: #00ffff;
+  filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.8));
+}
+
+.neon-icon-magenta {
+  color: #ff00ff;
+  filter: drop-shadow(0 0 15px rgba(255, 0, 255, 0.8));
+}
+
+.neon-icon-yellow {
+  color: #ffff00;
+  filter: drop-shadow(0 0 15px rgba(255, 255, 0, 0.8));
+}
+
+.neon-icon-green {
+  color: #00ff00;
+  filter: drop-shadow(0 0 15px rgba(0, 255, 0, 0.8));
+}
+
+/* Glowing Text */
+.glow-text {
+  color: #00ffff;
+  text-shadow: 
+    0 0 10px rgba(0, 255, 255, 0.8),
+    0 0 20px rgba(0, 255, 255, 0.6),
+    0 0 30px rgba(0, 255, 255, 0.4);
+}
+
+/* Animated Grid Background */
+.grid-background {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: gridMove 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes gridMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(50px, 50px); }
+}
+
+/* Neon Border Animation */
+@keyframes neonPulse {
+  0%, 100% { 
+    box-shadow: 
+      0 0 20px rgba(0, 255, 255, 0.5),
+      0 0 40px rgba(0, 255, 255, 0.3);
+  }
+  50% { 
+    box-shadow: 
+      0 0 40px rgba(0, 255, 255, 0.8),
+      0 0 60px rgba(0, 255, 255, 0.5);
+  }
+}
+
+.neon-pulse {
+  animation: neonPulse 2s ease-in-out infinite;
+}
+
+/* Service Cards Neon */
+.service-item {
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid #00ffff;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-10px);
+  border-color: #ff00ff;
+  box-shadow: 
+    0 0 40px rgba(255, 0, 255, 0.6),
+    0 0 60px rgba(255, 0, 255, 0.4);
+}
+
+.service-item .icon {
+  background: transparent;
+  border: 2px solid #00ffff;
+  box-shadow: 
+    0 0 20px rgba(0, 255, 255, 0.6),
+    inset 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.service-item .icon i {
+  color: #00ffff;
+  filter: drop-shadow(0 0 10px rgba(0, 255, 255, 0.8));
+}
+
+/* Floating Particles */
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #00ffff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+  animation: floatParticle 10s linear infinite;
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(100vh) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px) translateX(100px);
+    opacity: 0;
+  }
+}
+
+/* Text Colors */
+p, span, li {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+h4, h5, h6 {
+  color: #ffffff;
+}
+
+/* Footer - Black Background */
+#footer.footer {
+  background: #000000 !important;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#footer .footer-top {
+  background: transparent;
+}
+
+#footer h4 {
+  color: #ffffff;
+}
+
+#footer p,
+#footer a {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+#footer a:hover {
+  color: #00ffff;
+}
+
+#footer .social-links a {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#footer .social-links a:hover {
+  background: rgba(0, 255, 255, 0.2);
+  border-color: #00ffff;
+  color: #00ffff;
+}
+
+#footer .copyright {
+  background: rgba(0, 0, 0, 0.5);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* About Us - Clean text, no glow */
+#about h3,
+#about h4,
+#about h5 {
+  color: #ffffff;
+  text-shadow: none;
+}
+
+#about p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Stat Cards - Neon Border with Parallax Animation */
+.stat-card {
+  position: relative;
+  padding: 2.5rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--neon-color-1), var(--neon-color-2));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.8;
+  animation: statBorderGlow 3s infinite ease-in-out;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.stat-card:hover::before {
+  opacity: 1;
+  animation: statBorderGlow 1.5s infinite ease-in-out;
+}
+
+/* Stat Card Glow Effect */
+.stat-card-glow {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.2;
+  pointer-events: none;
+  animation: statGlowMove 4s infinite ease-in-out;
+}
+
+@keyframes statGlowMove {
+  0%, 100% {
+    top: -30px;
+    right: -30px;
+  }
+  50% {
+    top: auto;
+    bottom: -30px;
+    right: auto;
+    left: -30px;
+  }
+}
+
+@keyframes statBorderGlow {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Neon Border Variants */
+.neon-border-cyan {
+  --neon-color-1: #00ffff;
+  --neon-color-2: #00d4ff;
+}
+
+.neon-border-cyan .stat-card-glow {
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.4) 0%, transparent 70%);
+}
+
+.neon-border-magenta {
+  --neon-color-1: #ff00ff;
+  --neon-color-2: #ff00aa;
+}
+
+.neon-border-magenta .stat-card-glow {
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.4) 0%, transparent 70%);
+}
+
+.neon-border-teal {
+  --neon-color-1: #00ffaa;
+  --neon-color-2: #00ff88;
+}
+
+.neon-border-teal .stat-card-glow {
+  background: radial-gradient(circle, rgba(0, 255, 170, 0.4) 0%, transparent 70%);
+}
+
+.neon-border-yellow {
+  --neon-color-1: #ffff00;
+  --neon-color-2: #ffdd00;
+}
+
+.neon-border-yellow .stat-card-glow {
+  background: radial-gradient(circle, rgba(255, 255, 0, 0.4) 0%, transparent 70%);
+}
+
+/* Stat Card Content */
+.stat-card-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.stat-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+}
+
+.stat-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: 14px;
+}
+
+.stat-list li {
+  color: rgba(255, 255, 255, 0.85);
+  padding-left: 1.5rem;
+  position: relative;
+  margin-bottom: 0.5rem;
+}
+
+.stat-list li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--neon-color-1, #00ffff);
+  font-size: 18px;
+}
+
+/* Text Color Utilities */
+.text-cyan {
+  color: #00ffff !important;
+}
+
+.text-magenta {
+  color: #ff00ff !important;
+}
+
+.text-teal {
+  color: #00ffaa !important;
+}
+
+.text-yellow {
+  color: #ffff00 !important;
+}
+
+/* Value Cards - Neon Colored with Animation */
+.value-card-neon {
+  position: relative;
+  padding: 2.5rem 1.5rem;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(15px);
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid transparent;
+}
+
+.value-card-neon::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 16px;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--neon-color-1), var(--neon-color-2), var(--neon-color-1));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: valueRotateBorder 4s linear infinite;
+}
+
+.value-card-neon:hover {
+  transform: translateY(-12px) rotate(2deg);
+  box-shadow: 
+    0 25px 50px rgba(0, 0, 0, 0.5),
+    0 0 40px var(--neon-color-1);
+}
+
+@keyframes valueRotateBorder {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.value-card-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.3;
+  pointer-events: none;
+  animation: valueGlowPulse 3s infinite ease-in-out;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes valueGlowPulse {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+}
+
+.value-icon-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1.5rem;
+}
+
+.value-icon {
+  font-size: 64px;
+  color: var(--neon-color-1);
+  filter: drop-shadow(0 0 20px var(--neon-color-1));
+  animation: valueIconFloat 3s infinite ease-in-out;
+}
+
+@keyframes valueIconFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.value-title {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 22px;
+  text-shadow: 0 0 10px var(--neon-color-1);
+}
+
+.value-card-neon p {
+  position: relative;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Value Card Color Variants */
+.neon-border-blue {
+  --neon-color-1: #4d9aff;
+  --neon-color-2: #1e5799;
+}
+
+.neon-border-blue .value-card-glow {
+  background: radial-gradient(circle, rgba(77, 154, 255, 0.5) 0%, transparent 70%);
+}
+
+.neon-border-green {
+  --neon-color-1: #00ff88;
+  --neon-color-2: #00cc6a;
+}
+
+.neon-border-green .value-card-glow {
+  background: radial-gradient(circle, rgba(0, 255, 136, 0.5) 0%, transparent 70%);
+}
+
+.neon-border-orange {
+  --neon-color-1: #ff9500;
+  --neon-color-2: #ff6b00;
+}
+
+.neon-border-orange .value-card-glow {
+  background: radial-gradient(circle, rgba(255, 149, 0, 0.5) 0%, transparent 70%);
+}
+
+.neon-border-red {
+  --neon-color-1: #ff3366;
+  --neon-color-2: #ff0044;
+}
+
+.neon-border-red .value-card-glow {
+  background: radial-gradient(circle, rgba(255, 51, 102, 0.5) 0%, transparent 70%);
+}
+
+/* Service Cards - Neon with Flip Animation */
+.service-card-neon {
+  position: relative;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 2px solid var(--neon-color-1);
+  min-height: 350px;
+}
+
+.service-card-neon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 0%, var(--neon-color-1) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-card-neon:hover::before {
+  opacity: 0.15;
+}
+
+.service-card-neon:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.6),
+    0 0 50px var(--neon-color-1);
+  border-color: var(--neon-color-2);
+}
+
+.service-glow {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.25;
+  pointer-events: none;
+  background: radial-gradient(circle, var(--neon-color-1) 0%, transparent 70%);
+  top: -50px;
+  right: -50px;
+  animation: serviceGlowRotate 6s infinite ease-in-out;
+}
+
+@keyframes serviceGlowRotate {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.3);
+  }
+}
+
+.service-icon-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 1.5rem;
+}
+
+.service-icon-wrapper i {
+  font-size: 72px;
+  color: var(--neon-color-1);
+  filter: drop-shadow(0 0 25px var(--neon-color-1));
+  transition: all 0.4s ease;
+}
+
+.service-card-neon:hover .service-icon-wrapper i {
+  transform: scale(1.2) rotate(5deg);
+  filter: drop-shadow(0 0 35px var(--neon-color-1));
+}
+
+.service-title {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 15px var(--neon-color-1);
+}
+
+.service-card-neon p {
+  position: relative;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.service-link {
+  position: relative;
+  z-index: 2;
+  color: var(--neon-color-1);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.service-link:hover {
+  color: var(--neon-color-2);
+  gap: 1rem;
+  text-shadow: 0 0 10px var(--neon-color-1);
+}
+
+.service-link i {
+  transition: transform 0.3s ease;
+}
+
+.service-link:hover i {
+  transform: translateX(5px);
+}
+
+/* Only Vision/Values/Services get neon effects */
+.neon-section h4,
+.neon-section h5 {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+

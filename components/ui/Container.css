@@ -1,0 +1,11 @@
+/* Bootstrap Container Pattern - EXACT from ANSARTECHNOLOGIES */
+/* Container is defined inline in component using Tailwind classes */
+/* 
+  Bootstrap container specs:
+  - width: 100%
+  - padding-left: 15px
+  - padding-right: 15px  
+  - margin: 0 auto (centered)
+  - max-width based on breakpoint
+*/
+
